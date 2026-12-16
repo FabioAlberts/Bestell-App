@@ -1,0 +1,16 @@
+.head {   
+    display: flex;
+    justify-content: space-around;
+    padding: 16px;
+    gap: 840px;
+}
+
+.logo {
+    height: 36px;
+    width: 72px;
+}
+
+.menue {
+    height: 36px;
+    width: 36px;
+}
