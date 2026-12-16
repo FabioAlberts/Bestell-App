@@ -23,11 +23,25 @@
     background-position: bottom;
 }
 
+.burger_house {
+    height: 200px;
+    width: 200px;
+    border-radius: 640px;
+}
+
+.burger_round {
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    border-color: #FDEADC;
+}
+
 .headline {
     display: flex;
     justify-content: center;
     align-items: center;
     flex-direction: column;
+    padding: 48px 150px 48px 150px;
 }
 
 .endline {
