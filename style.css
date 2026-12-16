@@ -14,3 +14,24 @@
     height: 36px;
     width: 36px;
 }
+
+.main_container {
+    background-image: url(./Assets/img/hero.jpg);
+    height: 50vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: bottom;
+}
+
+.headline {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.endline {
+    display: flex;
+    justify-content: space-between;
+    padding: 24px;
+}

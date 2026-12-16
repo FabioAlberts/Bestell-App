@@ -8,3 +8,15 @@ header {
     background-color: orange;
 }
 
+main{
+
+}
+
+footer {
+    background-color: orange;
+}
+
+footer p {
+    color: white;
+    font-size: 24px;
+}
