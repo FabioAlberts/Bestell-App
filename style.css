@@ -27,13 +27,14 @@
     height: 200px;
     width: 200px;
     border-radius: 640px;
+    border-color: #FDEADC;
+    border-shadow: black;
 }
 
 .burger_round {
     display: flex;
     justify-content: center;
     align-items: baseline;
-    border-color: #FDEADC;
 }
 
 .headline {
