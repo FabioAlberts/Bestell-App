@@ -12,6 +12,10 @@ main{
 
 }
 
+h3 {
+    font-size: 48px;
+}
+
 footer {
     background-color: orange;
     min-height: 140px;

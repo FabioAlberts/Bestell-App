@@ -27,8 +27,7 @@
     height: 200px;
     width: 200px;
     border-radius: 640px;
-    border-color: #FDEADC;
-    border-shadow: black;
+    border-color: black;
 }
 
 .burger_round {
@@ -44,6 +43,21 @@
     flex-direction: column;
     padding: 48px 150px 48px 150px;
 }
+
+.category_head {
+    background-color: orange;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 48px;
+}
+
+.category_img {
+    height: 128px;
+    width: 128px;
+}
+
+
 
 .endline {
     display: flex;
