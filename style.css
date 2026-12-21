@@ -47,6 +47,7 @@
 
 .endline {
     display: flex;
-    justify-content: space-between;
-    padding: 24px;
+    justify-content: space-around;
+    align-items: center;
+    padding: 48px 0 24px 0;
 }
